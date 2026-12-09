@@ -4,9 +4,17 @@ A Windows app that sims a World of Warcraft: Forever character and finds gear up
 
 ## Getting it
 
-Download `SyntagesBoubous.zip` from the latest release on the Releases page, unzip it and start `SyntagesBoubous.exe`.
-Windows asks once whether to run it, since the app is not signed with a paid certificate: choose More info, then
-Run anyway. From then on the app updates itself when a new version is out.
+Download [SyntagesBoubous.exe](https://github.com/asbanoglou/SyntagesBoubous/releases/latest/download/SyntagesBoubous.exe) and start it. The link
+always gives the newest version.
+
+- If the browser warns that the file is not commonly downloaded, choose to keep it.
+- Windows asks once whether to run the app, since it is not signed with a paid certificate. Choose More info, then
+  Run anyway.
+
+From then on the app updates itself when a new version is out.
+
+The Releases page also has `SyntagesBoubous.zip`, the same app zipped, for a browser that will not keep the exe.
+Download it, unzip it and start the exe. If the zip does not open, download the exe above instead.
 
 ## Credits
 
